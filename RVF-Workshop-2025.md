@@ -17,3 +17,12 @@ This page contains information about our contribution to the "3rd European RISC-
 ## Details
 
 TODO
+
+## Acknowledgement
+
+This work has been developed in the ZuSE project Scale4Edge. Scale4Edge is funded by the German Federal Ministry of Research, Technology and Space (BMFTR)
+(reference numbers: 16ME0122K-16ME0140+16ME0465+16ME0900+16ME0901). The authors are responsible for the content of this publication.
+
+<img width="144" height="95" alt="image" src="https://github.com/user-attachments/assets/c1be6450-5df4-4acc-bf12-fba2b5028467" />
+
+
