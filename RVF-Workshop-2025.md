@@ -16,7 +16,10 @@ This page contains information about our contribution to the "3rd European RISC-
 
 ## Details
 
-TODO
+Work in Progress
+
+Current implementation is available on the [`tgc-support`](https://github.com/tum-ei-eda/isaac-toolkit/tree/tgc-support) branch.
+Detailed documentation on how to use the refactored flow and reproduce the presented results will be posted soon after cleaning up the codebase :)
 
 ## Acknowledgement
 
